@@ -1,11 +1,11 @@
 // Saves a tattoo enquiry and, once email is set up, sends the client an instant copy.
 // Email turns on when these Vercel env vars exist: RESEND_API_KEY, MAIL_FROM
-// (e.g. "Tatted by Ells <ells@aiengineered.co.uk>") and optionally OWNER_EMAIL
+// (e.g. "Tatted by Ells <ells@mail.aiengineered.co.uk>") and optionally OWNER_EMAIL
 // (Ells's inbox: gets a new-enquiry alert and is used as the reply-to address).
 
 const SB_URL = process.env.SUPABASE_URL || 'https://pgcahzxhuzqzqantvmpg.supabase.co';
 const SB_KEY = process.env.SUPABASE_PUBLISHABLE_KEY || 'sb_publishable_g-Qgja1NUQXn1FDRPRYkgA_bX6JWO_s';
-const SITE = 'https://tattedbyellis.aiengineered.co.uk';
+const SITE = 'https://tattedbyells.aiengineered.co.uk';
 const IG = 'https://www.instagram.com/tatted_byells/';
 
 const str = (v, n) => (typeof v === 'string' ? v.trim().slice(0, n) : '');
@@ -84,7 +84,7 @@ module.exports = async (req, res) => {
         to: [p.email],
         ...(owner ? { reply_to: owner } : {}),
         subject: `Thanks for your tattoo enquiry, ${first}`,
-        text: `Hi ${first},\n\nThanks for getting in touch! I've got your idea and I'll look it over and get back to you by ${how} as soon as I can.\n\nYour idea: ${p.idea}\n${summary.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\nSee my latest work: ${IG}\n\nElls x\nTatted by Ells`,
+        text: `Hi ${first},\n\nThanks for getting in touch! I've got your idea and I'll look it over and get back to you by ${how} as soon as I can.\n\nYour idea: ${p.idea}\n${summary.map(([k, v]) => `${k}: ${v}`).join('\n')}\n\nSee my latest work: ${IG}\n\nElls x\nTatted by Ells · Derby${owner ? '' : `\n\nThis inbox isn't checked. To get in touch, message me on Instagram @tatted_byells.`}`,
         html: `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.6;color:#1a1618;max-width:520px">
 <p>Hi ${esc(first)},</p>
 <p>Thanks for getting in touch! I've got your idea and I'll look it over and get back to you by ${esc(how)} as soon as I can.</p>
@@ -92,8 +92,8 @@ module.exports = async (req, res) => {
 <tr><td style="padding:4px 16px 4px 0;color:#777;vertical-align:top">Your idea</td><td style="padding:4px 0">${esc(p.idea)}</td></tr>
 ${summary.map(([k, v]) => `<tr><td style="padding:4px 16px 4px 0;color:#777">${esc(k)}</td><td style="padding:4px 0">${esc(v)}</td></tr>`).join('')}
 </table>
-<p><a href="${IG}" style="color:#e23a4e">See my latest work on Instagram</a></p>
-<p>Ells x<br><span style="color:#777">Tatted by Ells</span></p></div>`
+<p><a href="${IG}" style="color:#b85776">See my latest work on Instagram</a></p>
+<p>Ells x<br><span style="color:#777">Tatted by Ells · Derby</span></p>${owner ? '' : `<p style="color:#999;font-size:12px">This inbox isn't checked. To get in touch, message me on Instagram <a href="${IG}" style="color:#999">@tatted_byells</a>.</p>`}</div>`
       });
       emailed = true;
     } catch (e) { /* the enquiry is saved either way */ }

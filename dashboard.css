@@ -32,14 +32,14 @@ body.dash{min-height:100vh;min-height:100dvh}
 .cards{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .card-btn{width:100%;text-align:left;display:grid;gap:6px;padding:16px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;cursor:pointer}
 .card-btn:hover{border-color:var(--soft)}
-.card-btn.is-new{border-color:rgba(226,58,78,.5);background:linear-gradient(180deg,#1b1418,var(--panel))}
+.card-btn.is-new{border-color:rgba(233,169,191,.55);background:linear-gradient(180deg,#1d1519,var(--panel))}
 .c-row{display:flex;align-items:center;gap:10px}
 .c-name{font:600 17px "Inter Tight",sans-serif;margin-right:auto}
 .c-time{color:var(--muted);font-size:13px;white-space:nowrap}
 .c-meta{color:#cfc8cf;font-size:14.5px}
 .c-idea{color:var(--muted);font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pill{display:inline-block;font-size:12px;font-weight:600;border-radius:999px;padding:2px 9px;border:1px solid var(--soft);color:var(--muted)}
-.pill.new{background:var(--acc);border-color:var(--acc);color:#fff}
+.pill.new{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
 .pill.replied{color:#e9c46a;border-color:rgba(233,196,106,.45)}
 .pill.booked{color:#7bd389;border-color:rgba(123,211,137,.45)}
 .c-tags{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:var(--muted)}
@@ -53,7 +53,7 @@ body.dash{min-height:100vh;min-height:100dvh}
 .s-meta{color:var(--muted);font-size:14.5px}
 .contact{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .contact a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--ink);text-decoration:none;font:500 15px Inter,sans-serif}
-.contact a.main{background:var(--acc);border-color:var(--acc);color:#fff}
+.contact a.main{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
 .contact a:hover{border-color:var(--muted)}
 .s-sec{margin-top:24px}
 .s-sec h2{font-size:13px;font-family:Inter,sans-serif;font-weight:600;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}

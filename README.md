@@ -1,6 +1,6 @@
 # Tatted by Ells
 
-Live enquiry site for Tatted by Ells (Instagram @tatted_byells), built by AiEngineered.
+Live enquiry site for Tatted by Ells (Derby, Instagram @tatted_byells), built by AiEngineered. Live at https://tattedbyells.aiengineered.co.uk
 
 - `/` enquiry form (idea, style, placement, size, budget, timing, up to 3 photos, contact details) with an instant on-screen reply
 - `/dashboard` passcode-protected list of enquiries with status, notes, photos and one-tap contact buttons

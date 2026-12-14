@@ -28,7 +28,7 @@
   const stepper = document.getElementById('stepper');
   if (!W) return;
 
-  const STYLES = ['Fine line', 'Blackwork', 'Script', 'Floral', 'Colour', 'Not sure'];
+  const STYLES = ['Fine line', 'Script', 'Floral', 'Ornamental', 'Red / colour', 'Not sure'];
   const PLACES = ['Forearm', 'Upper arm', 'Wrist', 'Hand', 'Back', 'Ribs', 'Leg', 'Ankle', 'Other'];
   const SIZES = [['Small', 'up to 5cm'], ['Medium', '5–10cm'], ['Large', '10–20cm'], ['Big piece', '20cm+']];
   const BUDGETS = ['Not sure yet', 'Under £100', '£100–£200', '£200–£400', '£400+'];
