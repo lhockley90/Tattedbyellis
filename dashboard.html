@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Enquiries · Tatted by Ells</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c0b0d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Enquiries">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/dashboard.css">
+</head>
+<body class="dash">
+
+<section class="login" id="login" hidden>
+  <form class="login-card" id="loginForm">
+    <span class="mark">Tatted by Ells</span>
+    <h1>Your enquiries</h1>
+    <label class="lab" for="code">Passcode</label>
+    <input type="password" id="code" autocomplete="current-password" autocapitalize="off" spellcheck="false" required>
+    <label class="check"><input type="checkbox" id="remember" checked> Keep me signed in on this phone</label>
+    <p class="err" id="loginErr" role="alert"></p>
+    <button class="btn" type="submit" id="loginBtn">Open</button>
+  </form>
+</section>
+
+<section class="app" id="app" hidden>
+  <header class="d-top">
+    <a class="mark" href="/" target="_blank" rel="noopener">Tatted by Ells</a>
+    <span class="d-sub">Enquiries</span>
+    <button class="icon-btn" id="refresh" type="button" aria-label="Refresh">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+    </button>
+    <button class="icon-btn" id="signout" type="button" aria-label="Sign out">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 17l-5-5 5-5M5 12h11"/></svg>
+    </button>
+  </header>
+  <nav class="tabs" id="tabs" aria-label="Filter enquiries"></nav>
+  <p class="d-status" id="dStatus" role="status"></p>
+  <ul class="cards" id="cards"></ul>
+</section>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-in" role="dialog" aria-modal="true" aria-labelledby="sName">
+    <div class="sheet-top">
+      <button class="icon-btn" id="close" type="button" aria-label="Back to list">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <span class="d-sub" id="sWhen"></span>
+    </div>
+    <div id="sBody"></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden><img alt="Reference photo, full size" id="lbImg"><button class="icon-btn" type="button" aria-label="Close photo">×</button></div>
+
+<script src="/dashboard.js"></script>
+</body>
+</html>

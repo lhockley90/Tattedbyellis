@@ -1,8 +1,10 @@
-# Tatted by Ellis
+# Tatted by Ells
 
-Booking site preview and plan for Tatted by Ellis, built by AiEngineered.
+Live enquiry site for Tatted by Ells (Instagram @tatted_byells), built by AiEngineered.
 
-- `/` booking site preview with the enquiry, instant reply, deposit and booking flow
-- `/plan` plan and pricing
+- `/` enquiry form (idea, style, placement, size, budget, timing, up to 3 photos, contact details) with an instant on-screen reply
+- `/dashboard` passcode-protected list of enquiries with status, notes, photos and one-tap contact buttons
+- `/api/enquiry` saves the enquiry to Supabase (project `aiengineered-clients`, schema `ells`) and, when `RESEND_API_KEY` + `MAIL_FROM` env vars are set, emails the client a copy (and `OWNER_EMAIL` an alert)
+- `/api/keepalive` daily cron that keeps the free database awake and clears photos older than 6 months
 
-Static site, deployed on Vercel.
+Static site plus Vercel functions, no build step.
