@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tattedbyells.aiengineered.co.uk/</loc><lastmod>2026-12-14</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://tattedbyells.aiengineered.co.uk/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/medusa-butterfly.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/butterflies.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/floral-shoulder.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/hummingbird.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/lily-script.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/cross-florals.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/tarot.jpg</image:loc></image:image>
+    <image:image><image:loc>https://tattedbyells.aiengineered.co.uk/work/script-forearm.jpg</image:loc></image:image>
+  </url>
 </urlset>
